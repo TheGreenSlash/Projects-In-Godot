@@ -1,0 +1,55 @@
+[gd_scene load_steps=6 format=3 uid="uid://cndvcpptp4fyl"]
+
+[ext_resource type="Texture2D" uid="uid://dwapl81o8wml2" path="res://purple.png" id="1_4vpte"]
+[ext_resource type="Script" path="res://level.gd" id="1_adost"]
+[ext_resource type="PackedScene" uid="uid://xcn2nduvglwy" path="res://ufo.tscn" id="2_nkvwu"]
+[ext_resource type="PackedScene" uid="uid://chu7o8sn4hmmr" path="res://Maze.tscn" id="4_xktn7"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_3ixnq"]
+font_size = 70
+font_color = Color(1, 0.0392157, 0.560784, 1)
+
+[node name="Level1" type="Node2D"]
+script = ExtResource("1_adost")
+
+[node name="Graphics" type="Node" parent="."]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Graphics"]
+layer = -10
+
+[node name="Background" type="TextureRect" parent="Graphics/CanvasLayer"]
+z_index = -10
+offset_left = -2302.0
+offset_top = -1419.0
+offset_right = 3218.0
+offset_bottom = 2884.0
+texture = ExtResource("1_4vpte")
+stretch_mode = 1
+
+[node name="StartLabel" type="Label" parent="Graphics"]
+offset_left = 331.0
+offset_top = 38.0
+offset_right = 540.0
+offset_bottom = 137.0
+rotation = 1.5209
+text = "START"
+label_settings = SubResource("LabelSettings_3ixnq")
+
+[node name="EndLabel" type="Label" parent="Graphics"]
+offset_left = -399.0
+offset_top = 169.0
+offset_right = -190.0
+offset_bottom = 268.0
+rotation = 1.67249
+text = "END
+"
+label_settings = SubResource("LabelSettings_3ixnq")
+
+[node name="UFO" parent="." instance=ExtResource("2_nkvwu")]
+z_index = 1
+position = Vector2(143, 172)
+
+[node name="Maze" parent="." instance=ExtResource("4_xktn7")]
+position = Vector2(26, 14)
+
+[connection signal="body_exited" from="Maze" to="." method="_on_maze_body_exited"]

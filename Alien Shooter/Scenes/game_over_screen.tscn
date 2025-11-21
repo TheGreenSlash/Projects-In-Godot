@@ -1,0 +1,76 @@
+[gd_scene load_steps=5 format=3 uid="uid://c0uieyileweoo"]
+
+[ext_resource type="Script" path="res://scripts/game_over_screen.gd" id="1_ebs86"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ik7fo"]
+bg_color = Color(0.658824, 0.0745098, 0.0823529, 0.623529)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="LabelSettings" id="LabelSettings_nt5jd"]
+font_size = 70
+
+[sub_resource type="LabelSettings" id="LabelSettings_cpbrh"]
+font_size = 60
+font_color = Color(0, 1, 1, 1)
+
+[node name="GameOverScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ebs86")
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -337.0
+offset_top = -215.0
+offset_right = 337.0
+offset_bottom = 215.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ik7fo")
+
+[node name="GameoverLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 120.0
+offset_top = 92.0
+offset_right = 522.0
+offset_bottom = 290.0
+text = "GAME OVER
+
+"
+label_settings = SubResource("LabelSettings_nt5jd")
+
+[node name="Score" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 185.0
+offset_right = 500.0
+offset_bottom = 271.0
+text = "Score: 9999
+"
+label_settings = SubResource("LabelSettings_cpbrh")
+
+[node name="RetryButton" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 290.0
+offset_right = 488.0
+offset_bottom = 367.0
+theme_override_font_sizes/font_size = 50
+text = "Retry
+"
+
+[connection signal="pressed" from="Panel/RetryButton" to="." method="_on_retry_button_pressed"]

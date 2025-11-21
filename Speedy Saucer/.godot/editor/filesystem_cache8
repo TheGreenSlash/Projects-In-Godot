@@ -1,0 +1,11 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1720199061
+darkPurple.png::CompressedTexture2D::1425203884257837310::1702918175::1702918175::1::::<><>::
+icon.svg::CompressedTexture2D::646611802479760604::1702917954::1702917974::1::::<><>::
+level.gd::GDScript::-1::1703078675::0::1::::<>Node2D<>::
+level_1.tscn::PackedScene::5692768908285490887::1703773952::0::1::::<><>::uid://dwapl81o8wml2::::res://purple.png<>res://level.gd<>uid://xcn2nduvglwy::::res://ufo.tscn<>uid://chu7o8sn4hmmr::::res://Maze.tscn
+Maze.tscn::PackedScene::5307420534523557633::1703773952::0::1::::<><>::uid://ukm5udy0y0pm::::res://darkPurple.png
+purple.png::CompressedTexture2D::8704348783857009985::1702918175::1702918175::1::::<><>::
+ufo.gd::GDScript::-1::1703009051::0::1::::<>RigidBody2D<>::
+ufo.tscn::PackedScene::1619310384899246576::1703773952::0::1::::<><>::res://ufo.gd<>uid://dtiw52o2awktb::::res://ufoGreen.png
+ufoGreen.png::CompressedTexture2D::8510755890877754815::1702918195::1702918195::1::::<><>::

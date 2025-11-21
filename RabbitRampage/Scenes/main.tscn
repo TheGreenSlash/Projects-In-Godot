@@ -1,0 +1,30 @@
+[gd_scene load_steps=5 format=3 uid="uid://df2bdkxobthoj"]
+
+[ext_resource type="PackedScene" uid="uid://dkftw0hrdwt50" path="res://Scenes/player.tscn" id="1_jwo14"]
+[ext_resource type="Script" path="res://scripts/Main.cs" id="1_nxpnl"]
+[ext_resource type="Texture2D" uid="uid://dhhe3q1d801oi" path="res://Assets/purple.png" id="4_dl5mh"]
+[ext_resource type="Script" path="res://scripts/BulletManager.cs" id="4_tlkfl"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_nxpnl")
+
+[node name="Player" parent="." instance=ExtResource("1_jwo14")]
+position = Vector2(132, 95)
+
+[node name="BulletManager" type="Node" parent="."]
+script = ExtResource("4_tlkfl")
+
+[node name="Graphics" type="Node" parent="."]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Graphics"]
+layer = -10
+
+[node name="TextureRect" type="TextureRect" parent="Graphics/CanvasLayer"]
+offset_left = -4103.0
+offset_top = -2422.0
+offset_right = 5714.0
+offset_bottom = 2836.0
+texture = ExtResource("4_dl5mh")
+stretch_mode = 1
+
+[connection signal="BulletFired" from="Player" to="." method="OnBulletFired"]

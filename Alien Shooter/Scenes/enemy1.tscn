@@ -1,0 +1,37 @@
+[gd_scene load_steps=5 format=3 uid="uid://gi4jfyb7rbeg"]
+
+[ext_resource type="Texture2D" uid="uid://x0lsgmbyocnx" path="res://Assets/textures/enemy_ship.png" id="1_nglhe"]
+[ext_resource type="Script" path="res://Scripts/enemy1.gd" id="1_qaq2d"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_n2bl1"]
+radius = 7.35033
+height = 37.3401
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0kjgd"]
+radius = 12.3693
+
+[node name="Enemy1" type="Area2D"]
+collision_layer = 2
+collision_mask = 13
+script = ExtResource("1_qaq2d")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+rotation = 4.71239
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("1_nglhe")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = 4.71239
+scale = Vector2(4.2175, 3.58864)
+shape = SubResource("CapsuleShape2D_n2bl1")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="."]
+position = Vector2(12, -35)
+shape = SubResource("CircleShape2D_0kjgd")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="."]
+position = Vector2(12, 35)
+shape = SubResource("CircleShape2D_0kjgd")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

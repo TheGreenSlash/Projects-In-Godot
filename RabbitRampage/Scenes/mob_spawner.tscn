@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://h1ws5056dbtd"]
+
+[node name="mobSpawner" type="Node"]
+
+[node name="spawnPoints" type="Node" parent="."]
+
+[node name="sPoint1" type="Marker2D" parent="spawnPoints"]
+position = Vector2(323, -94)
+
+[node name="sPoint2" type="Marker2D" parent="spawnPoints"]
+position = Vector2(1113, -104)
+
+[node name="sPoint3" type="Marker2D" parent="spawnPoints"]
+position = Vector2(811, -100)
+
+[node name="spoint4" type="Marker2D" parent="spawnPoints"]
+position = Vector2(-167, 71)
+
+[node name="spoint5" type="Marker2D" parent="spawnPoints"]
+position = Vector2(-164, 266)
+
+[node name="spoint6" type="Marker2D" parent="spawnPoints"]
+position = Vector2(-147, 456)
+
+[node name="spoint7" type="Marker2D" parent="spawnPoints"]
+position = Vector2(-155, 732)
+
+[node name="spoint8" type="Marker2D" parent="spawnPoints"]
+position = Vector2(79, 799)
+
+[node name="spoint9" type="Marker2D" parent="spawnPoints"]
+position = Vector2(419, 819)
+
+[node name="spoint10" type="Marker2D" parent="spawnPoints"]
+position = Vector2(722, 833)
+
+[node name="spoint11" type="Marker2D" parent="spawnPoints"]
+position = Vector2(1053, 779)
+
+[node name="spoint12" type="Marker2D" parent="spawnPoints"]
+position = Vector2(1356, 773)
+
+[node name="spoint13" type="Marker2D" parent="spawnPoints"]
+position = Vector2(1359, 547)
+
+[node name="spoint14" type="Marker2D" parent="spawnPoints"]
+position = Vector2(1353, 352)
+
+[node name="spoint15" type="Marker2D" parent="spawnPoints"]
+position = Vector2(1328, 157)
+
+[node name="spoint16" type="Marker2D" parent="spawnPoints"]
+position = Vector2(1372, -99)
+
+[node name="spoint17" type="Marker2D" parent="spawnPoints"]
+position = Vector2(-172, -102)
+
+[node name="sPoint18" type="Marker2D" parent="spawnPoints"]
+position = Vector2(580, -95)
+
+[node name="sPoint19" type="Marker2D" parent="spawnPoints"]
+position = Vector2(93, -126)

@@ -1,0 +1,26 @@
+[gd_scene load_steps=4 format=3 uid="uid://xcn2nduvglwy"]
+
+[ext_resource type="Script" path="res://ufo.gd" id="1_pqjt7"]
+[ext_resource type="Texture2D" uid="uid://dtiw52o2awktb" path="res://ufoGreen.png" id="1_vaq68"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cubj2"]
+radius = 41.5848
+
+[node name="UFO" type="RigidBody2D"]
+texture_repeat = 1
+position = Vector2(491, 300)
+gravity_scale = 0.0
+script = ExtResource("1_pqjt7")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(2, 2)
+texture = ExtResource("1_vaq68")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0.422104, -0.758278)
+shape = SubResource("CircleShape2D_cubj2")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(0.3, 0.3)
+limit_left = -5000

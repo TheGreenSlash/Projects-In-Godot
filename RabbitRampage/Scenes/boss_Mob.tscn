@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dte15mqg81h20"]
+
+[ext_resource type="Texture2D" uid="uid://dpl0tdp38cw5" path="res://icon.svg" id="1_ndox5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8jojh"]
+radius = 50.1597
+
+[node name="bossMob" type="Area2D"]
+scale = Vector2(2, 2)
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+modulate = Color(1, 0, 0, 1)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("1_ndox5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_8jojh")

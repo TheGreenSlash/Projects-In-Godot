@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://drij5bfk2y54p"]
+
+[ext_resource type="Script" path="res://scripts/path_enemy.gd" id="1_rj32q"]
+[ext_resource type="PackedScene" uid="uid://gi4jfyb7rbeg" path="res://Scenes/enemy1.tscn" id="2_cno7p"]
+
+[sub_resource type="Curve2D" id="Curve2D_sov62"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -199, 605, -27.7369, 25.3697, 27.7369, -25.3697, 82, 419, -117.959, -41.2733, 117.959, 41.2733, 406, 200, -51.6333, -24.6942, 51.6333, 24.6942, 620, 456, -15.7145, 0, 15.7145, 0, 797, 467, -34.7963, 14.592, 34.7963, -14.592, 928, 448, -29.184, 24.6942, 29.184, -24.6942, 1031, 371, 32.9768, 65.7754, -32.9768, -65.7754, 1025, 204, 39.5334, 36.3887, -39.5334, -36.3887, 929, 60, 47.6336, -7.23433, -47.6336, 7.23433, 728, 20, 80.1848, -117.562, -80.1848, 117.562, 552, 163, -50.5108, -86.4296, 50.5108, 86.4296, 642, 487, 0, 0, 0, 0, 798, 527, -107.756, 46.0209, 107.756, -46.0209, 1053, 491, 1.12246, 8.9797, -1.12246, -8.9797, 1158, 380, -17.9594, 87.552, 17.9594, -87.552, 1170, 237, 0, 0, 0, 0, 1263, 68, 0, 0, 0, 0, 1575, 17)
+}
+point_count = 18
+
+[node name="PathEnemy" type="Path2D"]
+position = Vector2(-87, 36)
+curve = SubResource("Curve2D_sov62")
+script = ExtResource("1_rj32q")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="."]
+position = Vector2(-199, 605)
+rotation = -0.58471
+loop = false
+
+[node name="Enemy1" parent="PathFollow2D" instance=ExtResource("2_cno7p")]
+speed = 0

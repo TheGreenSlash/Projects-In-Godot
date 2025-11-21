@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://di4157tfvlow8"]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_kge5w"]
+[ext_resource type="FontFile" uid="uid://cywaa0htfkaca" path="res://assets/fonts/Kenney Pixel Square.ttf" id="1_sr1wx"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_uggbu"]
+font = ExtResource("1_sr1wx")
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_kge5w")
+
+[node name="TimeLabel" type="Label" parent="."]
+layout_mode = 0
+offset_left = 84.0
+offset_top = -4.0
+offset_right = 184.0
+offset_bottom = 23.0
+text = "Time:9999
+"
+label_settings = SubResource("LabelSettings_uggbu")
+horizontal_alignment = 1
+vertical_alignment = 1

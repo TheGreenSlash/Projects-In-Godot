@@ -1,0 +1,62 @@
+[gd_scene load_steps=7 format=3 uid="uid://b3wq4cxs8neom"]
+
+[ext_resource type="Script" path="res://scripts/hud.gd" id="1_atbtt"]
+[ext_resource type="FontFile" uid="uid://cubsm4xe0kpw1" path="res://Assets/font/Kenney Blocks.ttf" id="1_esg7v"]
+[ext_resource type="Texture2D" uid="uid://cx4xt00j48ro1" path="res://Assets/textures/orb.png" id="3_au5er"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_i6ryn"]
+font = ExtResource("1_esg7v")
+font_size = 40
+
+[sub_resource type="LabelSettings" id="LabelSettings_26xnh"]
+font_size = 30
+
+[sub_resource type="LabelSettings" id="LabelSettings_u00cc"]
+font_size = 50
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_atbtt")
+
+[node name="Score" type="Label" parent="."]
+layout_mode = 0
+offset_left = 944.0
+offset_top = 8.0
+offset_right = 1304.0
+offset_bottom = 83.0
+text = "SCORE: 9999
+"
+label_settings = SubResource("LabelSettings_i6ryn")
+
+[node name="LifeTexture" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 25.0
+offset_top = 20.0
+offset_right = 151.0
+offset_bottom = 138.0
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("3_au5er")
+
+[node name="X" type="Label" parent="."]
+layout_mode = 0
+offset_left = 100.0
+offset_top = 33.0
+offset_right = 140.0
+offset_bottom = 105.0
+text = "X"
+label_settings = SubResource("LabelSettings_26xnh")
+
+[node name="LivesLeft" type="Label" parent="."]
+layout_mode = 0
+offset_left = 126.0
+offset_top = 19.0
+offset_right = 166.0
+offset_bottom = 105.0
+text = "3
+"
+label_settings = SubResource("LabelSettings_u00cc")
